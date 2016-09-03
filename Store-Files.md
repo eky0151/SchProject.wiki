@@ -3,8 +3,9 @@
 Install nuget package **WindowsAzure.Storage** and **ConfigurationManager**.
 
 Add the connection string to app.config or web.config 
+```csharp
  <add key="StorageConnectionString" value="DefaultEndpointsProtocol=https;AccountName=account-name;AccountKey=account-key" />
-
+```
 ### Our blob images URI
 Original: https://techsupportfiles.blob.core.windows.net/images/original/
 
