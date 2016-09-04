@@ -20,6 +20,7 @@ AzureBlobUploader.UploadImage(filePath)
 ```
 
 ## Download files
+Use the URL(above)+FILENAME 
 Under development
 ```csharp
 // Retrieve storage account from connection string.
