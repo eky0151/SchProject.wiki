@@ -16,7 +16,9 @@ Original: https://techsupportfiles.blob.core.windows.net/images/original/
 ## Upload Files
 Add reference to TechSharedLibraries
 ```csharp
-AzureBlobUploader.UploadImage(filePath)
+AzureBlobUploader.UploadImageAsync(string filePath)
+AzureBlobUploader.UploadFileAsync(string filePath)
+AzureBlobUploader.UploadFilesAsync(List<string> files)
 ```
 
 ## Download files
